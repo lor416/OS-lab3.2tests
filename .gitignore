@@ -361,3 +361,52 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# ========================================
+# ДОПОЛНИТЕЛЬНЫЕ ПРАВИЛА ДЛЯ ВАШЕГО ПРОЕКТА
+# ========================================
+
+# Google Test результаты
+*.gtest.xml
+
+# Временные файлы тестов
+test_results/
+TestResults/
+
+# Файлы предкомпилированных заголовков (если используются)
+*.pch
+
+# Файлы экспорта (если создаете DLL)
+*.exp
+*.lib
+
+# Файлы отладки Windows
+*.pdb
+*.idb
+
+# Файлы дампа памяти
+*.dmp
+
+# Файлы профилировщика
+*.prof
+
+# Резервные копии файлов
+*.bak
+*.backup
+
+# Локальные настройки (если есть)
+*.local
+local.properties
+
+# Файлы пакетов (если используете vcpkg или другие менеджеры пакетов)
+packages/
+vcpkg_installed/
+
+# Файлы CMake (если используется)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Автогенерируемые файлы документации
+docs/_build/
